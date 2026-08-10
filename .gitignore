@@ -1,0 +1,33 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environments and packaging
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Local outputs, checkpoints, and logs
+output/
+outputs/
+results/
+runs/
+figures/
+checkpoints/
+*.log
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
